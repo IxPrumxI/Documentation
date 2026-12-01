@@ -55,18 +55,6 @@ To show the bot as streaming, write `streaming`, a YouTube or Twitch link and th
 activity: "streaming https://www.twitch.tv/yourchannel Live now"
 ```
 
-### Placeholders
-
-Placeholders can be used in `activity`. Only global placeholders are available by default.
-
-You can inject more context entities using [Additional context](/ascension/placeholders#additional-context)
-
-| Placeholder                                           | Value                         |
-|-------------------------------------------------------|-------------------------------|
-| [`%playerlist_count%`](placeholders#playerlist_count) | The number of players online. |
-
-More placeholders can be found in [Placeholders](/ascension/placeholders).
-
 ## Examples
 
 A bot that switches between two presences every minute:

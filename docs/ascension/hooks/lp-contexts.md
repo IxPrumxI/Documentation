@@ -17,9 +17,9 @@ Available contexts:
 * `discordsrv:primary_server_id` - the user's primary server (server tag)
 
 <details>
-<summary>Is a user fulfilling the LP context in `/lp user <user> info` but not actually receiving the group?</summary>
+<summary>Is a user fulfilling the LP context in `/lp user <user> info` but not receiving the expected primary group?</summary>
 
-If a user seems to be fulfilling the LuckPerms context in `/lp user <user> info` but they don't get their primary group set when adding a higher weighted parent with the relevant context then set `primary-group-calculation` to `all-parents-by-weight` in the LuckPerms config.
+A matching context means the group is active for the user but it does not necessarily make that group their primary group. To calculate the primary group by weight, set `primary-group-calculation` to `all-parents-by-weight` in the LuckPerms config **and assign weights to the relevant groups**. For example, use `/lp group <group> setweight <weight>`. The intended primary group must have a higher weight than the other inherited groups.
 </details>
 
 ##### Examples
